@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "email": "jagen@ensetcorp.my",
+      "password": "password123",
+      "role": "Admin",
+      "name": "Jagen (Admin)"
+    },
+    {
+      "email": "admin@ensetcorp.my",
+      "password": "admin123",
+      "role": "Admin",
+      "name": "System Admin"
+    },
+    {
+      "email": "tech1@ensetcorp.my",
+      "password": "password123",
+      "role": "User",
+      "name": "Tech Officer One"
+    },
+    {
+      "email": "user@ensetcorp.my",
+      "password": "password123",
+      "role": "User",
+      "name": "Standard User"
+    }
+  ],
+  "assets": [
+    {
+      "id": "1",
+      "assetId": "AST-4092",
+      "description": "Fluke 87V Industrial Multimeter",
+      "imagePath": "",
+      "pdfPath": "",
+      "serialNumber": "FL87V-90821",
+      "category": "Electrical Equipment",
+      "status": "Checked Out",
+      "location": "Calibration Lab B",
+      "technician": "",
+      "serviceOrder": "",
+      "checkOutDate": "",
+      "expectedReturnDate": "",
+      "actualReturnDate": "",
+      "conditionOut": "Good",
+      "conditionIn": "",
+      "calibrationDueDate": "2026-07-15",
+      "notes": "Last calibrated in July 2025. Standard calibration cycle of 12 months.",
+      "comments": [
+        {
+          "id": "c1",
+          "userEmail": "tech1@ensetcorp.my",
+          "userName": "Tech Officer One",
+          "commentText": "Passed internal verification. Ready for field use.",
+          "createdAt": "2026-06-15T10:00:00.000Z"
+        },
+        {
+          "id": "1782882305957",
+          "userEmail": "jagen@ensetcorp.my",
+          "userName": "Jagen (Admin)",
+          "commentText": "test",
+          "createdAt": "2026-07-01T05:05:05.957Z"
+        }
+      ],
+      "createdAt": "2026-06-01T08:00:00.000Z",
+      "updatedAt": "2026-07-01T05:19:13.622Z",
+      "lastInspectionDate": "2026-07-08",
+      "qty": 1,
+      "qtyUnit": "Unit"
+    },
+    {
+      "id": "2",
+      "assetId": "AST-8120",
+      "description": "Hilti TE 60-ATC Combihammer",
+      "imagePath": "",
+      "pdfPath": "",
+      "serialNumber": "HT60-32981A",
+      "category": "Power Tools",
+      "status": "Calibration Pending",
+      "location": "Miri",
+      "technician": "tech1@ensetcorp.my",
+      "serviceOrder": "SO-2026-9811",
+      "checkOutDate": "2026-06-10",
+      "expectedReturnDate": "2026-06-25",
+      "actualReturnDate": "",
+      "conditionOut": "Good",
+      "conditionIn": "",
+      "calibrationDueDate": "2027-01-10",
+      "notes": "Assigned for heavy concrete drilling.",
+      "comments": [],
+      "createdAt": "2026-06-10T09:00:00.000Z",
+      "updatedAt": "2026-07-01T03:40:33.680Z",
+      "lastInspectionDate": "",
+      "qty": 1,
+      "qtyUnit": "Unit"
+    },
+    {
+      "id": "1782877516462",
+      "assetId": "AST-9655",
+      "description": "WCM",
+      "imagePath": "/uploads/0001-0101__1_-0_1782877506498.jpg",
+      "pdfPath": "",
+      "serialNumber": "",
+      "category": "Power Tools",
+      "status": "Available",
+      "location": "",
+      "technician": "",
+      "serviceOrder": "",
+      "checkOutDate": "",
+      "expectedReturnDate": "2026-07-01",
+      "actualReturnDate": "",
+      "conditionOut": "Good",
+      "conditionIn": "",
+      "calibrationDueDate": "",
+      "notes": "",
+      "comments": [],
+      "createdAt": "2026-07-01T03:45:16.462Z",
+      "updatedAt": "2026-07-01T05:19:57.250Z",
+      "lastInspectionDate": "",
+      "qty": 1,
+      "qtyUnit": "Unit"
+    }
+  ],
+  "notificationsLog": [
+    {
+      "id": "notif-001",
+      "assetId": "AST-8120",
+      "assetName": "Hilti TE 60-ATC Combihammer",
+      "technician": "tech1@ensetcorp.my",
+      "type": "Overdue",
+      "recipientEmail": "tech1@ensetcorp.my",
+      "subject": "[OVERDUE NOTICE] Assigned Equipment AST-8120 is Overdue",
+      "body": "Hello Tech Officer One,\n\nThis is an automated notification that the Hilti TE 60-ATC Combihammer (Serial: HT60-32981A, Service Order: SO-2026-9811) was expected back on 2026-06-25, which is now overdue.\n\nPlease update the check-in status or return the equipment to Site Alpha Metro.\n\nThank you,\nAsset Control Database System",
+      "sentAt": "2026-06-26T08:00:00.000Z"
+    },
+    {
+      "id": "notif-1782877278509-651",
+      "assetId": "1",
+      "assetName": "Fluke 87V Industrial Multimeter",
+      "technician": "calibration-team@ensetcorp.my",
+      "type": "Calibration",
+      "recipientEmail": "calibration-team@ensetcorp.my",
+      "subject": "[CALIBRATION ALERT] Equipment AST-4092 Calibration Due Soon",
+      "body": "Hello,\n\nThis is an automated warning that the following instrument requires calibration verification:\n\n- Equipment: Fluke 87V Industrial Multimeter\n- Asset ID: AST-4092\n- Serial Number: FL87V-90821\n- Calibration Due Date: 2026-07-15 (due in 14 days)\n- Current Location: Calibration Lab B\n\nPlease take appropriate calibration measures and record the calibration completion.\n\nThank you,\nAsset Control Database System",
+      "sentAt": "2026-07-01T03:41:18.509Z"
+    }
+  ],
+  "categories": [
+    "Power Tools",
+    "Electrical Equipment",
+    "Instrument Equipment",
+    "Safety Equipment",
+    "Mechanical",
+    "Computer/IT",
+    "Lifting Tool"
+  ]
+}

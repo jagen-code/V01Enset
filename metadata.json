@@ -1,0 +1,6 @@
+{
+  "name": "Enset Asset Tracking",
+  "description": "Central asset tracking and logging database with automated Gemini AI asset identification, multi-user role-based permissions, notification alerts, and printable PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

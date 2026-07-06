@@ -1,0 +1,9 @@
+                              <td className="pr-6 text-right space-x-2">
+                                <button
+                                  onClick={() => openFormModal(asset)}
+                                  className="p-1.5 bg-gray-50 border border-[#D1D1C7] rounded text-gray-700 hover:bg-[#FAF9F6] transition-colors"
+                                  title="View/Edit details & comment"
+                                >
+                                  <Edit3 className="w-4 h-4" />
+                                </button>
+                                
